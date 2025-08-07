@@ -1,0 +1,58 @@
+# Enemy AI – Learning by Observation
+
+This project is an artificial intelligence developed from scratch, without using paid services or pre-trained models, with the goal of being used as an enemy in a game. The AI must learn on its own by observing the player's behavior patterns.
+
+---
+
+## 🎯 Objective
+
+Create an AI that:
+
+- Observes the player's movements.
+- Learns based on those patterns.
+- Uses what it learned to predict the player's next moves.
+- Intelligently surrounds the player.
+
+---
+
+## 🧪 Status
+
+The current focus is on building the learning component:
+- The AI will analyze observed data from the player (such as position at each moment).
+- From that, it will try to predict upcoming movements.
+
+Integration with the game (developed in Unity) will be done in the future.
+
+---
+
+## 🛠 Tools
+
+- **VS Code** – Development environment  
+- **Python** – Language used to build the AI  
+- **JSON files** – To store movement data and predictions  
+
+---
+
+## 📁 Project Structure
+
+ai_enemy_project/
+│
+├── main.py # Main AI code
+├── player_data.json # Observed player data
+├── ai_prediction.json # Prediction made by the AI
+└── README.md # This file
+
+yaml
+Copiar
+Editar
+
+---
+
+## 👤 Author
+
+**Artur Aragão**  
+AI created as part of a personal and educational experiment.
+
+GitHub: art2324
+
+---
